@@ -88,7 +88,7 @@ Identifies four risks in the Week 9 design, adds owned safeguards, then writes s
 - [Loop_Curtis_CIT140_Week1011_Marked_Design.drawio](Week10-11_Safeguards_And_Acceptance_Testing/Artifact/Loop_Curtis_CIT140_Week1011_Marked_Design.drawio) — editable marked design, safeguards K-01 to K-04
 - [Loop_Curtis_CIT140_Week1011_Marked_Design.png](Week10-11_Safeguards_And_Acceptance_Testing/Artifact/Loop_Curtis_CIT140_Week1011_Marked_Design.png) — full-size marked design
 - Baseline under review, preserved unchanged: [Loop_Curtis_CIT140_Week09_Design.drawio](Week09_What_Should_The_Better_System_Look_Like/Artifact/Loop_Curtis_CIT140_Week09_Design.drawio)
-- Topics 10–11 receipt — pending
+- [Week10-11_Mission_Receipt.pdf](Week10-11_Safeguards_And_Acceptance_Testing/Receipt/Week10-11_Mission_Receipt.pdf) — shared receipt covering Parts A and B
 ## Completeness and known limits
 
 Every artifact each assignment required is present in this repository. The notes below explain two differences a reader will notice between the earlier and later weeks.
