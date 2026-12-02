@@ -23,6 +23,7 @@ Defines the MR-17 incident without proposing a repair.
 - [CIT140-Week01-Problem-Brief.pdf](Week01_Something_Isnt_Adding_Up/artifact/CIT140-Week01-Problem-Brief.pdf) — the artifact
 - [CIT140-Week01-Meridian-Forge-Evidence-Packet.docx](Week01_Something_Isnt_Adding_Up/evidence/CIT140-Week01-Meridian-Forge-Evidence-Packet.docx) — supplied case evidence
 - [Week01_Mission_Receipt.pdf](Week01_Something_Isnt_Adding_Up/receipt/Week01_Mission_Receipt.pdf) — receipt `CIT140-W01-PROBLEM-MU5XI6GY-3RQRP`
+- [CIT140-Week01-Mission-Receipt.html](Week01_Something_Isnt_Adding_Up/receipt/CIT140-Week01-Mission-Receipt.html) — the original receipt as issued by the course site, kept alongside the PDF it was converted from
 
 ### Week 2 — Business Case Recommendation · Meridian Forge
 Recommends revising the proposed QA Control Review rather than proceeding as written.
