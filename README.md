@@ -1,6 +1,6 @@
 # CIT 140 — Systems Analyst Portfolio
 
-**Curtis Loop** · Introduction to Systems Analysis and Design · Weeks 1–11
+**Curtis Loop** · Introduction to Systems Analysis and Design · Weeks 1–11 and final project
 
 This repository holds the case investigations completed for CIT 140. Each week produced one artifact, stored in its own folder with any supporting evidence and the mission receipt for that week. Canvas holds the official submissions, dates and grades.
 
@@ -90,6 +90,13 @@ Identifies four risks in the Week 9 design, adds owned safeguards, then writes s
 - [Loop_Curtis_CIT140_Week1011_Marked_Design.png](Week10-11_Safeguards_And_Acceptance_Testing/Artifact/Loop_Curtis_CIT140_Week1011_Marked_Design.png) — full-size marked design
 - Baseline under review, preserved unchanged: [Loop_Curtis_CIT140_Week09_Design.drawio](Week09_What_Should_The_Better_System_Look_Like/Artifact/Loop_Curtis_CIT140_Week09_Design.drawio)
 - [Week10-11_Mission_Receipt.pdf](Week10-11_Safeguards_And_Acceptance_Testing/Receipt/Week10-11_Mission_Receipt.pdf) — shared receipt covering Parts A and B
+## Final project: First Trial Plan
+
+Five-part plan for a limited first trial of the request-and-delivery system, built on the Week 9 design and the Topics 10-11 safeguards and acceptance-testing review.
+
+- [Loop_Curtis_CIT140_Final_First_Trial_Plan.html](Final_First_Trial_Plan/Artifact/Loop_Curtis_CIT140_Final_First_Trial_Plan.html) — editable plan
+- [Loop_Curtis_CIT140_Final_First_Trial_Plan.pdf](Final_First_Trial_Plan/Artifact/Loop_Curtis_CIT140_Final_First_Trial_Plan.pdf) — printable plan
+
 ## Completeness and known limits
 
 Every artifact each assignment required is present in this repository. The notes below explain two differences a reader will notice between the earlier and later weeks.
